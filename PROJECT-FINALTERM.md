@@ -1,18 +1,13 @@
-PROJECT: Xây dựng ứng dụng quản lý sinh viên.
+Xây dựng ứng dụng quản lý thư viện.
 Yêu cầu:
 - Giao diện cửa sổ JavaFX.
-- Có chức năng quản lý sinh viên.
-+ Thêm, sửa, xóa sinh viên.
-+ Liệt kê thông tin về sinh viên, có thể lọc ra các sinh viên có điểm trung bình > n (n tùy chọn).
-- Có chức năng quản lý môn học.
-+ Thêm, sửa, xóa môn học.
-- Có chức năng đăng ký học cho sinh viên
-+ Sinh viên có thể đăng ký môn học mà mình muốn.
-- Có chức năng nhập điểm cho sinh viên
-+ Nhập điểm môn học mà sinh viên đã học bằng cách sử dụng chức năng này.
-- Dữ liệu được lưu trữ xuống file nhị phân
-+ Cần tạo các lớp liên quan đến “sinh viên”, “môn học” để đọc, ghi xuống 1 hay nhiều file.
+- Có chức năng quản lý sách, tài liệu.
++ Thêm, sửa, xóa sách, tài liệu và số lượng.
++ Liệt kê thông sách, tài liệu; Số lượng tồn; Người đang mượn, ….
+- Có chức năng mượn sách, trả sách.
++ Khi xử lý chức năng này cần có thêm thông tin sinh viên mượn.
+- Dữ liệu được lưu trữ xuống file nhị phân+ Cần tạo các lớp liên quan đến “sách, tài liệu” để đọc, ghi xuống file.
 - Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn
 như ArrayList, LinkedList, Map, ….
-- Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách thêm
-các nghiệp vụ cho bài toán (tùy chọn)
+- Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách tìm
+hiểu về bài toán quản lý thư viện (tùy chọn).
